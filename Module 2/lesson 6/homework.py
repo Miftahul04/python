@@ -11,17 +11,19 @@ for i in range(start_number,end_number+1):
         even_count+=1
     else:
         odd_count+=1
-        while i > 0:
-            digit = i % 10
-            sum_of_digits + digit
-            i = i // 10
-            if i % 3 == 0 and i % 5 == 0:
-                multiples_of_3_5+=1
-            elif i % 2 == 0 and i % 5 == 0:
-                even_multiple_5 +=1
+    temp = i
+    while temp > 0:
+        digit = temp % 10
+        sum_of_digits += digit
+        temp = temp // 10
+        print("Sum of the digits:", sum_of_digits)
+    if i % 3 == 0 and i % 5 == 0:
+         multiples_of_3_5+=1
+    if i % 2 == 0 and i % 5 == 0:
+        even_multiple_5 +=1
 
 print("Even count:", even_count)
 print("Odd count:",odd_count)
-print("Sum of the digits:", sum_of_digits)
+
 print("Multiples of 3 and 5:",multiples_of_3_5)
 print("Even multiples of 5:",even_multiple_5)
